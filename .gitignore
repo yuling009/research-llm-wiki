@@ -1,0 +1,9 @@
+# PDF 文献（体积大，有版权，只跟踪 sources.csv 中的元数据）
+raw/papers/*.pdf
+
+# Claude Code 本地配置
+.claude/
+
+# 系统文件
+.DS_Store
+Thumbs.db
